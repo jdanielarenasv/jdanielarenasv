@@ -4,7 +4,7 @@
 
 I work remotely and asynchronously, with clear written communication in English and Spanish.
 
-**Portfolio with full case studies:** [cliffdaniel.github.io](https://cliffdaniel.github.io)
+**Portfolio with full case studies:** [jdanielarenasv.github.io](https://jdanielarenasv.github.io)
 
 ### Hire me on Fiverr
 
@@ -17,13 +17,13 @@ I work remotely and asynchronously, with clear written communication in English 
 
 ## Open source
 
-**[vibe-audit](https://github.com/cliffdaniel/vibe-audit)**: finds the security holes AI coding tools leave in Lovable, Bolt, Supabase and Next.js apps (exposed keys, tables without RLS, `using (true)` policies, CVE-2025-29927). One command, runs locally:
+**[vibe-audit](https://github.com/jdanielarenasv/vibe-audit)**: finds the security holes AI coding tools leave in Lovable, Bolt, Supabase and Next.js apps (exposed keys, tables without RLS, `using (true)` policies, CVE-2025-29927). One command, runs locally:
 
 ```bash
-npx github:cliffdaniel/vibe-audit ./my-app
+npx github:jdanielarenasv/vibe-audit ./my-app
 ```
 
-<img src="https://raw.githubusercontent.com/cliffdaniel/vibe-audit/main/demo.png" alt="vibe-audit output" width="640">
+<img src="https://raw.githubusercontent.com/jdanielarenasv/vibe-audit/main/demo.png" alt="vibe-audit output" width="640">
 
 ## Recent work
 
