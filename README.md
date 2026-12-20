@@ -15,6 +15,16 @@ I work remotely and asynchronously, with clear written communication in English 
 | Fast, scalable Next.js web app with React and TypeScript | [View gig](https://www.fiverr.com/danielarenas675/build-a-fast-and-scalable-nextjs-web-app-with-react-and-typescript) |
 | Custom MCP server to connect your tools and data to Claude | [View gig](https://www.fiverr.com/danielarenas675/build-a-custom-mcp-server-to-connect-your-tools-and-data-to-claude) |
 
+## Open source
+
+**[vibe-audit](https://github.com/cliffdaniel/vibe-audit)**: finds the security holes AI coding tools leave in Lovable, Bolt, Supabase and Next.js apps (exposed keys, tables without RLS, `using (true)` policies, CVE-2025-29927). One command, runs locally:
+
+```bash
+npx github:cliffdaniel/vibe-audit ./my-app
+```
+
+<img src="https://raw.githubusercontent.com/cliffdaniel/vibe-audit/main/demo.png" alt="vibe-audit output" width="640">
+
 ## Recent work
 
 Most of my client work lives in private repositories, so here are screenshots instead of code.
