@@ -4,6 +4,8 @@
 
 I work remotely and asynchronously, with clear written communication in English and Spanish.
 
+**Portfolio with full case studies:** [cliffdaniel.github.io](https://cliffdaniel.github.io)
+
 ### Hire me on Fiverr
 
 | Service | |
