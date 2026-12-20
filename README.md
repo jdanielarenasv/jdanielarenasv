@@ -21,6 +21,8 @@ I work remotely and asynchronously, with clear written communication in English 
 
 <img src="https://raw.githubusercontent.com/jdanielarenasv/whatsapp-ai-agent/main/demo.png" alt="whatsapp-ai-agent example conversation" width="640">
 
+**[supabase-rls-mcp](https://github.com/jdanielarenasv/supabase-rls-mcp)**: an MCP server that lets Claude query your Supabase data as a real user, so Row Level Security decides what the AI can see. Read-only by default, allowlisted tables and columns, refuses secret keys, audit log.
+
 **[vibe-audit](https://github.com/jdanielarenasv/vibe-audit)**: finds the security holes AI coding tools leave in Lovable, Bolt, Supabase and Next.js apps (exposed keys, tables without RLS, `using (true)` policies, CVE-2025-29927). One command, runs locally:
 
 ```bash
